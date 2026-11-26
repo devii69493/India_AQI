@@ -1,0 +1,21 @@
+date,city,state,pm2_5,pm10,no2,so2,o3,co,us_aqi_mean,us_aqi_max,category
+2026-11-05,Ahmedabad,Gujarat,30.3,34.4,31.4,10.4,70.8,346.2,99.1,103.0,Unhealthy for Sensitive Groups
+2026-11-05,Bengaluru,Karnataka,15.2,15.5,20.4,7.2,60.6,681.2,67.6,74.0,Moderate
+2026-11-05,Bhopal,Madhya Pradesh,23.9,31.2,11.5,5.6,82.5,401.2,93.3,135.0,Unhealthy for Sensitive Groups
+2026-11-05,Bhubaneswar,Odisha,80.4,85.3,15.9,19.9,71.0,720.8,133.9,166.0,Unhealthy
+2026-11-05,Chandigarh,Chandigarh,41.5,43.3,26.2,15.0,82.3,737.8,123.5,135.0,Unhealthy for Sensitive Groups
+2026-11-05,Chennai,Tamil Nadu,8.7,10.7,8.5,5.3,42.7,371.0,59.5,67.0,Moderate
+2026-11-05,Delhi,Delhi,148.4,214.1,39.0,29.4,94.8,1257.2,226.6,230.0,Very Unhealthy
+2026-11-05,Guwahati,Assam,40.6,42.9,11.1,4.8,67.8,475.6,111.4,117.0,Unhealthy for Sensitive Groups
+2026-11-05,Hyderabad,Telangana,8.7,8.9,8.8,7.7,64.5,437.6,39.0,46.0,Good
+2026-11-05,Indore,Madhya Pradesh,32.3,41.8,14.2,6.4,79.0,354.3,119.4,147.0,Unhealthy for Sensitive Groups
+2026-11-05,Jaipur,Rajasthan,47.1,56.0,38.6,13.6,58.8,587.1,117.2,129.0,Unhealthy for Sensitive Groups
+2026-11-05,Kanpur,Uttar Pradesh,151.0,214.0,35.4,25.4,85.6,612.3,205.8,224.0,Very Unhealthy
+2026-11-05,Kochi,Kerala,27.3,28.1,16.8,6.7,75.8,397.5,88.9,101.0,Unhealthy for Sensitive Groups
+2026-11-05,Kolkata,West Bengal,101.3,109.0,28.5,39.8,92.8,860.3,171.1,181.0,Unhealthy
+2026-11-05,Lucknow,Uttar Pradesh,139.5,184.8,31.3,25.5,84.2,708.7,200.9,213.0,Very Unhealthy
+2026-11-05,Mumbai,Maharashtra,51.3,54.6,28.7,23.0,185.8,467.4,197.2,273.0,Very Unhealthy
+2026-11-05,Nagpur,Maharashtra,55.4,71.2,15.2,22.4,90.9,349.9,136.8,151.0,Unhealthy
+2026-11-05,Patna,Bihar,135.5,179.8,20.2,18.9,87.2,562.6,187.0,209.0,Very Unhealthy
+2026-11-05,Pune,Maharashtra,28.1,29.8,16.4,8.9,78.2,441.5,93.2,116.0,Unhealthy for Sensitive Groups
+2026-11-05,Visakhapatnam,Andhra Pradesh,25.0,25.7,31.7,56.7,43.8,1340.4,75.8,79.0,Moderate

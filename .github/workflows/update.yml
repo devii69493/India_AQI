@@ -1,0 +1,51 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # 01:17 UTC = 06:47 India time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: python -m unittest discover tests
+
+      - name: Fetch yesterday's data
+        run: python scripts/fetch.py
+
+      - name: Update the README table
+        run: python scripts/update_readme.py
+
+      - name: Commit and push if something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          DATA_DATE=$(python -c "import json; print(json.load(open('data/latest.json'))['date'])")
+          git commit -m "data: ${DATA_DATE}"
+          git push
